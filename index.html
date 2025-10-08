@@ -1,0 +1,223 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luxora — Luxury Artificial Jewellery & Sarees</title>
+  <meta name="description" content="Luxora — Curated luxury artificial jewellery and sarees. COD & WhatsApp orders. Shop premium designs without compromise." />
+  <style>
+    :root{--accent:#b8860b;--muted:#666;--bg:#faf7f5;--card:#fff}
+    *{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial}
+    body{margin:0;background:linear-gradient(180deg,#fffaf6,var(--bg));color:#111}
+    .container{max-width:1100px;margin:28px auto;padding:0 18px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ffda77);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    .brand h1{margin:0;font-size:20px;letter-spacing:0.6px}
+    nav{display:flex;gap:12px;align-items:center}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin:28px 0}
+.hero-left h2{font-size:34px;margin:0 0 10px}
+.hero-left p{color:var(--muted);margin:0 0 16px}
+.hero-cta{display:flex;gap:12px}
+
+.card{background:var(--card);border-radius:14px;padding:14px;box-shadow:0 6px 20px rgba(10,10,10,0.06)}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.product{display:flex;flex-direction:column;gap:10px}
+.product img{width:100%;height:200px;object-fit:cover;border-radius:10px}
+.product .title{font-weight:700}
+.product .price{color:var(--accent);font-weight:700}
+.small{font-size:13px;color:var(--muted)}
+
+footer{margin-top:36px;padding:20px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+/* responsive */
+@media(max-width:980px){.hero{grid-template-columns:1fr} .product-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.product-grid{grid-template-columns:1fr}.brand h1{font-size:16px}.hero-left h2{font-size:24px}}
+
+/* simple modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.45)}
+.modal.show{display:flex}
+.modal .dialog{width:520px;max-width:92%;background:white;padding:18px;border-radius:12px}
+.row{display:flex;gap:10px;align-items:center}
+input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">LJ</div>
+        <div>
+          <h1>Luxora</h1>
+          <div class="small">Luxury Artificial Jewellery & Handloom Sarees</div>
+        </div>
+      </div>
+      <nav>
+        <a class="small" href="#products">Products</a>
+        <a class="small" href="#about">About</a>
+        <a class="small" href="#contact">Contact</a>
+        <a class="btn" id="openShop" href="#">Shop Now</a>
+      </nav>
+    </header><section class="hero">
+  <div class="hero-left">
+    <h2>Curated luxury artificial jewellery & handloom sarees — ready to dazzle.</h2>
+    <p class="small">Premium designs, artist-finished pieces, and seamless ordering. COD available. Trusted delivery partner ships directly — no stock, no hassle.</p>
+    <div class="hero-cta">
+      <a class="btn" id="openWhats">Order via WhatsApp</a>
+      <a class="small" href="#products">Explore collection</a>
+    </div>
+
+    <div style="margin-top:16px;display:flex;gap:12px">
+      <div class="card" style="display:flex;gap:10px;align-items:center">
+        <div style="font-weight:700;font-size:20px;color:var(--accent)">40%</div>
+        <div class="small">Top margin for resellers</div>
+      </div>
+      <div class="card" style="display:flex;gap:10px;align-items:center">
+        <div style="font-weight:700;font-size:20px;color:#2b9348">99%</div>
+        <div class="small">Satisfied customers</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=abc" alt="hero image" style="width:100%;height:300px;object-fit:cover;border-radius:10px;margin-bottom:10px">
+    <div style="display:flex;gap:10px;align-items:center;justify-content:space-between">
+      <div>
+        <div style="font-weight:700">Best Seller Set</div>
+        <div class="small">Oxidized necklace with matching earrings</div>
+      </div>
+      <div style="text-align:right">
+        <div style="font-weight:700;color:var(--accent)">₹799</div>
+        <div class="small">COD available</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <h3 style="margin-bottom:6px">Featured Collection</h3>
+  <div class="product-grid">
+    <div class="product card">
+      <img src="https://images.unsplash.com/photo-1520975916520-2a7f7e0d0b6f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=def" alt="Earrings">
+      <div class="title">Oxidized Statement Earrings</div>
+      <div class="small">Hand-polished, nickel-free</div>
+      <div class="price">₹199</div>
+      <div style="display:flex;gap:8px">
+        <button class="btn" onclick="openQuickOrder('Oxidized Statement Earrings','199')">Order</button>
+        <button class="small" onclick="previewProduct(this)">View</button>
+      </div>
+    </div>
+
+    <div class="product card">
+      <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=ghi" alt="Choker">
+      <div class="title">Bridal Choker Set</div>
+      <div class="small">Gold-plated finish</div>
+      <div class="price">₹899</div>
+      <div style="display:flex;gap:8px">
+        <button class="btn" onclick="openQuickOrder('Bridal Choker Set','899')">Order</button>
+        <button class="small" onclick="previewProduct(this)">View</button>
+      </div>
+    </div>
+
+    <div class="product card">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=jkl" alt="Saree">
+      <div class="title">Handloom Silk Saree</div>
+      <div class="small">Traditional weave, rich texture</div>
+      <div class="price">₹1,599</div>
+      <div style="display:flex;gap:8px">
+        <button class="btn" onclick="openQuickOrder('Handloom Silk Saree','1599')">Order</button>
+        <button class="small" onclick="previewProduct(this)">View</button>
+      </div>
+    </div>
+
+    <!-- repeat or add more products easily -->
+  </div>
+</section>
+
+<section id="about" style="margin-top:26px">
+  <h3>About Luxora</h3>
+  <div class="small">Luxora curates premium artificial jewellery and handloom sarees for customers and resellers who want elegant designs without the premium price tag. We work with trusted suppliers who ship directly to your customers. Use this page as your branded storefront: update images, prices, and your contact details.</div>
+</section>
+
+<section id="contact" style="margin-top:18px">
+  <div class="card">
+    <h3>Contact & Wholesale</h3>
+    <div class="small">For bulk/reseller pricing, white-label shipments, and custom orders — message us on WhatsApp.</div>
+    <div style="margin-top:12px;display:flex;gap:10px">
+      <a class="btn" id="waLink" href="#">WhatsApp Us</a>
+      <a class="small" href="mailto:hello@luxora.example">hello@luxora.example</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="small">© Luxora — Premium Artificial Jewellery & Sarees</div>
+  <div class="small">Made for resellers — COD & Pan-India delivery</div>
+</footer>
+
+  </div>  <!-- modal for order -->  <div class="modal" id="modal">
+    <div class="dialog">
+      <h3 id="mTitle">Order</h3>
+      <div style="margin-top:8px" class="small">Fill details — we will forward your order and confirm delivery time.</div>
+      <div style="margin-top:10px">
+        <input id="name" placeholder="Your name" />
+        <div style="height:8px"></div>
+        <input id="phone" placeholder="Phone (with country code)" />
+        <div style="height:8px"></div>
+        <textarea id="address" placeholder="Shipping address"></textarea>
+        <div style="height:8px"></div>
+        <div style="display:flex;gap:8px;justify-content:flex-end">
+          <button class="small" onclick="closeModal()">Cancel</button>
+          <button class="btn" id="confirmOrder">Confirm & WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>  <script>
+    const modal=document.getElementById('modal');
+    const mTitle=document.getElementById('mTitle');
+    let currentProduct='';
+    let currentPrice='0';
+
+    function openQuickOrder(title,price){
+      currentProduct=title;currentPrice=price;
+      mTitle.textContent = Order: ${title} — ₹${price};
+      modal.classList.add('show');
+      document.getElementById('name').focus();
+    }
+    function closeModal(){modal.classList.remove('show')}
+
+    document.getElementById('confirmOrder').addEventListener('click',()=>{
+      const name=document.getElementById('name').value.trim();
+      const phone=document.getElementById('phone').value.trim();
+      const address=document.getElementById('address').value.trim();
+      if(!name||!phone||!address){alert('Please fill all fields');return}
+      // WhatsApp prefilled message for owner
+      const ownerNumber='91XXXXXXXXXX'; // <- replace with your WhatsApp number
+      const text = encodeURIComponent(New order from website:\nProduct: ${currentProduct}\nPrice: ₹${currentPrice}\nName: ${name}\nPhone: ${phone}\nAddress: ${address});
+      window.open(https://wa.me/${ownerNumber.replace('+','')}?text=${text},'_blank');
+      closeModal();
+    });
+
+    function previewProduct(button){
+      const card = button.closest('.product');
+      alert(card.querySelector('.title').innerText + " — " + card.querySelector('.price').innerText);
+    }
+
+    document.getElementById('openWhats').addEventListener('click',()=>{
+      // open generic Whatsapp contact
+      const owner='91XXXXXXXXXX';
+      window.open(https://wa.me/${owner}?text=${encodeURIComponent('Hello, I want to enquire about your products.')},'_blank')
+    })
+    document.getElementById('openShop').addEventListener('click',()=>{window.location='#products'})
+    document.getElementById('waLink').addEventListener('click',(e)=>{e.preventDefault();window.open('https://wa.me/91XXXXXXXXXX?text='+encodeURIComponent('Hello Luxora, I want to enquire about wholesale/reseller pricing'))})
+  </script>  <!--
+    How to use this file:
+    1. Replace '91XXXXXXXXXX' with your WhatsApp number in two places in the script.
+    2. Replace product images and text with your actual products.
+    3. Deploy to GitHub Pages / Netlify / any static host for free.
+    4. To accept payments: add Razorpay/Paytm links or integrate a Buy button that opens a payment link.
+    5. For Meesho reselling: keep product ordering flow via WhatsApp so you can place orders to Meesho suppliers privately.
+  --></body>
+</html>
